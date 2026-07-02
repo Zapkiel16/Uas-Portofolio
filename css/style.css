@@ -1,0 +1,581 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f7f5ef;
+    color:#333;
+    line-height:1.6;
+
+}
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:25px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.logo h2{
+
+    color:#4b3d2a;
+    font-size:30px;
+
+}
+
+nav ul{
+
+    list-style:none;
+    display:flex;
+    gap:30px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+    color:#444;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:#c38b3c;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    display:flex;
+    gap:30px;
+    align-items:center;
+    margin-bottom:50px;
+
+}
+
+.hero-image{
+
+    flex:1;
+
+}
+
+.hero-image img{
+
+    width:100%;
+    height:550px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.hero-content{
+
+    flex:1;
+
+    background:linear-gradient(135deg,#fff7d8,#f8ecd0);
+
+    padding:60px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+.hello{
+
+    color:#8f6f2d;
+    font-weight:bold;
+    margin-bottom:10px;
+
+}
+
+.hero-content h1{
+
+    font-size:52px;
+    margin-bottom:10px;
+
+}
+
+.hero-content span{
+
+    color:#b98534;
+
+}
+
+.hero-content h3{
+
+    color:#666;
+    margin-bottom:20px;
+
+}
+
+.description{
+
+    margin-bottom:35px;
+    color:#555;
+
+}
+
+.hero-button{
+
+    display:flex;
+    gap:15px;
+
+}
+
+.btn{
+
+    text-decoration:none;
+
+    background:#c38b3c;
+
+    color:white;
+
+    padding:13px 30px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#9d6d27;
+
+}
+
+.btn-outline{
+
+    text-decoration:none;
+
+    border:2px solid #c38b3c;
+
+    color:#c38b3c;
+
+    padding:13px 30px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.btn-outline:hover{
+
+    background:#c38b3c;
+
+    color:white;
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:45px;
+
+    margin-bottom:35px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.card h2{
+
+    margin-bottom:20px;
+
+    color:#4b3d2a;
+
+}
+
+/* ===========================
+   SKILL
+=========================== */
+
+.skill-container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.skill-box{
+
+    background:#f2e7c9;
+
+    color:#6b5125;
+
+    padding:12px 25px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.skill-box:hover{
+
+    background:#c38b3c;
+
+    color:white;
+
+}
+
+/* ===========================
+   PROJECT
+=========================== */
+
+.title{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#4b3d2a;
+
+    font-size:35px;
+
+}
+
+.project-container{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-bottom:40px;
+
+}
+
+.project-card{
+
+    flex:1;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.project-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.project-card h3{
+
+    padding:20px 20px 10px;
+
+}
+
+.project-card p{
+
+    padding:0 20px 20px;
+
+    color:#666;
+
+}
+
+.project-card a{
+
+    display:inline-block;
+
+    margin:0 20px 20px;
+
+    color:#c38b3c;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   ASIDE
+=========================== */
+
+aside{
+
+    background:#fffdf8;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    margin-bottom:40px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+aside h2{
+
+    margin-bottom:20px;
+
+    color:#4b3d2a;
+
+}
+
+.info p{
+
+    margin-bottom:12px;
+
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+form{
+
+    margin-top:25px;
+
+}
+
+form label{
+
+    display:block;
+
+    margin-top:18px;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+form input,
+form textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+form input:focus,
+form textarea:focus{
+
+    border-color:#c38b3c;
+
+}
+
+input[type="submit"]{
+
+    margin-top:25px;
+
+    background:#c38b3c;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+input[type="submit"]:hover{
+
+    background:#9d6d27;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:50px;
+
+    padding:30px;
+
+    text-align:center;
+
+    background:#4b3d2a;
+
+    color:white;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.hero{
+
+    flex-direction:column;
+
+}
+
+.hero-image img{
+
+    height:400px;
+
+}
+
+.hero-content{
+
+    padding:35px;
+
+}
+
+.hero-content h1{
+
+    font-size:38px;
+
+}
+
+.project-container{
+
+    flex-direction:column;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.container{
+
+    width:95%;
+
+}
+
+.hero-content h1{
+
+    font-size:30px;
+
+}
+
+.hero-content{
+
+    padding:25px;
+
+}
+
+.card{
+
+    padding:25px;
+
+}
+
+.skill-container{
+
+    justify-content:center;
+
+}
+
+.hero-button{
+
+    flex-direction:column;
+
+}
+
+.btn,
+.btn-outline{
+
+    text-align:center;
+
+}
+
+}
